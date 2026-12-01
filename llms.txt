@@ -1,0 +1,18 @@
+# MosStore
+
+> Minimalist modest fashion atelier and WooCommerce WordPress theme engineered for editorial clarity, WCAG AA accessibility, and 0.000 CLS Core Web Vitals performance.
+
+## Core Pages
+- [Storefront Home](https://arramuse-lab.github.io/MosStore/): Editorial modest boutique storefront featuring Hero Campaign, New Arrivals, Lookbook Banner, and Best Sellers.
+- [Catalog Archive](https://arramuse-lab.github.io/MosStore/#catalog): Filterable 4-column modest fashion catalog with sticky category and sorting sidebar.
+
+## Store Collections
+- Abaya Collection
+- Khimar & Drapes
+- Outerwear Series
+- Festive Capsule
+
+## Technical Highlights
+- 100% WordPress.org Theme Directory compliant classic theme (`0` REQUIRED, `0` WARNING, `0` RECOMMENDED)
+- Four 1-click design presets: Pure Atelier, Warm Linen, Liquid Glass, Noir Atelier
+- Standalone MosStore Companion plugin for Technical SEO, Schema.org `@graph` JSON-LD, Open Graph, Twitter Cards, and WooCommerce `MerchantReturnPolicy` with 5-plugin Auto-Yield

@@ -1,0 +1,206 @@
+/* Interactive Live Preview Toolbar & Demo Shell Styles */
+
+.ms-preview-bar {
+	position: sticky;
+	top: 0;
+	z-index: 200;
+	background: #141211;
+	color: #f5f5f4;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+	font-family: var(--ms-font-body, system-ui, sans-serif);
+	font-size: 12px;
+}
+
+.ms-preview-bar-inner {
+	max-width: 1440px;
+	margin-inline: auto;
+	padding: 8px 16px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 14px;
+}
+
+.ms-preview-badge {
+	font-family: var(--ms-font-display, sans-serif);
+	font-weight: 600;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: #ffffff;
+	padding-right: 10px;
+	border-right: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.ms-preview-group {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.ms-preview-group label {
+	color: #a8a29e;
+	font-size: 11px;
+}
+
+.ms-preview-group select,
+.ms-preview-group button {
+	background: rgba(255, 255, 255, 0.08);
+	color: #fafaf9;
+	border: 1px solid rgba(255, 255, 255, 0.18);
+	border-radius: 4px;
+	padding: 4px 8px;
+	font-size: 11.5px;
+	cursor: pointer;
+}
+
+.ms-preview-group button.is-active {
+	background: #ffffff;
+	color: #141211;
+	border-color: #ffffff;
+	font-weight: 600;
+}
+
+.ms-preview-group input[type="range"] {
+	width: 68px;
+	accent-color: #94a3b8;
+}
+
+.ms-preview-group input[type="color"] {
+	width: 24px;
+	height: 24px;
+	padding: 0;
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	background: transparent;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+.ms-preview-group input[type="checkbox"] {
+	accent-color: #94a3b8;
+}
+
+.ms-preview-view[hidden] {
+	display: none !important;
+}
+
+/* Preview header sticky offset below toolbar */
+body.ms-preview-mode .ms-header {
+	top: 44px;
+}
+
+@media (max-width: 960px) {
+	body.ms-preview-mode .ms-header {
+		top: 0;
+	}
+
+	.ms-preview-bar {
+		position: relative;
+	}
+}
+
+/* Single product vertical thumb gallery demo */
+.ms-demo-pdp-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 32px;
+	align-items: start;
+}
+
+.ms-demo-pdp-gallery {
+	display: grid;
+	grid-template-columns: 72px minmax(0, 1fr);
+	gap: 12px;
+	align-items: start;
+}
+
+.ms-demo-thumbs {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.ms-demo-thumb-btn {
+	padding: 0;
+	border: 2px solid transparent;
+	background: transparent;
+	cursor: pointer;
+	aspect-ratio: 1 / 1;
+	overflow: hidden;
+}
+
+.ms-demo-thumb-btn.is-active {
+	border-color: var(--ms-heading, #1c1917);
+}
+
+.ms-demo-thumb-btn img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.ms-demo-pdp-main {
+	aspect-ratio: 1 / 1;
+	overflow: hidden;
+	background: var(--ms-subtle);
+}
+
+.ms-demo-pdp-main img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.ms-demo-swatches {
+	display: flex;
+	gap: 8px;
+	margin: 10px 0 18px;
+}
+
+.ms-demo-swatch {
+	width: 24px;
+	height: 24px;
+	border-radius: 999px;
+	border: 2px solid transparent;
+	cursor: pointer;
+}
+
+.ms-demo-swatch.is-active {
+	border-color: var(--ms-heading);
+	box-shadow: 0 0 0 2px var(--ms-bg) inset;
+}
+
+.ms-demo-qty-bar {
+	display: flex;
+	gap: 12px;
+	margin: 18px 0 22px;
+}
+
+.ms-demo-stepper {
+	display: inline-flex;
+	border: 1px solid var(--ms-border);
+	height: 44px;
+}
+
+.ms-demo-stepper button {
+	width: 36px;
+	border: 0;
+	background: transparent;
+	color: var(--ms-heading);
+	cursor: pointer;
+	font-size: 1rem;
+}
+
+.ms-demo-stepper span {
+	width: 40px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+	.ms-demo-pdp-grid {
+		grid-template-columns: 1.05fr 0.95fr;
+		gap: 44px;
+	}
+}
