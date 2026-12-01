@@ -1,0 +1,188 @@
+# Copyright (C) 2026 Arramuse Lab
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MosStore Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/arramuse-lab/MosStore/issues\n"
+"POT-Creation-Date: 2026-12-01 08:53+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: mosstore-companion\n"
+
+#: mosstore-companion.php:49
+msgid "Settings"
+msgstr ""
+
+#: includes/seo.php:20
+msgid "Yoast SEO"
+msgstr ""
+
+#: includes/seo.php:23
+msgid "Rank Math SEO"
+msgstr ""
+
+#: includes/seo.php:26
+msgid "All in One SEO"
+msgstr ""
+
+#: includes/seo.php:29
+msgid "SEOPress"
+msgstr ""
+
+#: includes/seo.php:32
+msgid "The SEO Framework"
+msgstr ""
+
+#: includes/seo.php:105
+msgid "The requested page could not be found."
+msgstr ""
+
+#. translators: 1: search query, 2: site name
+#: includes/seo.php:112
+msgid "Search results for \"%1$s\" on %2$s."
+msgstr ""
+
+#. translators: 1: term name, 2: site name
+#: includes/seo.php:170
+msgid "Explore %1$s curated at %2$s."
+msgstr ""
+
+#. translators: 1: author name, 2: site name
+#: includes/seo.php:188
+msgid "Articles published by %1$s on %2$s."
+msgstr ""
+
+#: includes/seo.php:425
+msgid "Home"
+msgstr ""
+
+#. translators: %s: search query
+#: includes/seo.php:442
+msgid "Search: %s"
+msgstr ""
+
+#: includes/settings.php:113 includes/settings.php:114
+msgid "MosStore Companion"
+msgstr ""
+
+#: includes/settings.php:134
+msgid "MosStore Companion Settings"
+msgstr ""
+
+#. translators: %s: active SEO plugin name
+#: includes/settings.php:143
+msgid "Auto-Yield Active: %s is detected. Meta descriptions, canonicals, wp_robots, Open Graph/Twitter Cards, Schema.org @graph JSON-LD, and MerchantReturnPolicy hooks are automatically paused to prevent duplicate tags."
+msgstr ""
+
+#: includes/settings.php:155
+msgid "Technical SEO & Schema.org @graph"
+msgstr ""
+
+#: includes/settings.php:158
+msgid "Technical SEO Engine"
+msgstr ""
+
+#: includes/settings.php:162
+msgid "Enable meta descriptions, non-singular canonicals, search/404 noindex robots, Open Graph, Twitter Cards, and Schema.org @graph JSON-LD (auto-yields to Yoast, Rank Math, AIOSEO, SEOPress, and The SEO Framework)"
+msgstr ""
+
+#: includes/settings.php:167
+msgid "Agentic /llms.txt Endpoint"
+msgstr ""
+
+#: includes/settings.php:171
+msgid "Serve dynamic /llms.txt Markdown index (automatically yields if a physical llms.txt file exists)"
+msgstr ""
+
+#: includes/settings.php:177
+msgid "WooCommerce MerchantReturnPolicy Enrichment"
+msgstr ""
+
+#: includes/settings.php:180
+msgid "Enable Return Policy Schema"
+msgstr ""
+
+#: includes/settings.php:184
+msgid "Inject MerchantReturnPolicy into WooCommerce Product & Offer structured data"
+msgstr ""
+
+#: includes/settings.php:189
+msgid "Applicable Country (ISO 3166-1 alpha-2)"
+msgstr ""
+
+#: includes/settings.php:192
+msgid "Example: ID, US, GB, SG, MY."
+msgstr ""
+
+#: includes/settings.php:196
+msgid "Return Policy Category"
+msgstr ""
+
+#: includes/settings.php:199
+msgid "Finite Return Window"
+msgstr ""
+
+#: includes/settings.php:200
+msgid "Unlimited Return Window"
+msgstr ""
+
+#: includes/settings.php:201
+msgid "Returns Not Permitted"
+msgstr ""
+
+#: includes/settings.php:206
+msgid "Return Window (Days)"
+msgstr ""
+
+#: includes/settings.php:212
+msgid "Return Method"
+msgstr ""
+
+#: includes/settings.php:215
+msgid "Return by Mail"
+msgstr ""
+
+#: includes/settings.php:216
+msgid "Return in Store"
+msgstr ""
+
+#: includes/settings.php:217
+msgid "Return at Kiosk"
+msgstr ""
+
+#: includes/settings.php:222
+msgid "Return Fees"
+msgstr ""
+
+#: includes/settings.php:225
+msgid "Free Return"
+msgstr ""
+
+#: includes/settings.php:226
+msgid "Customer Pays Return Shipping"
+msgstr ""
+
+#: includes/settings.php:227
+msgid "Restocking Fees Apply"
+msgstr ""
+
+#: includes/settings.php:233
+msgid "Opt-In Performance Trimming"
+msgstr ""
+
+#: includes/settings.php:236
+msgid "Head & Emoji Cleanup"
+msgstr ""
+
+#: includes/settings.php:240
+msgid "Remove WordPress emoji scripts/styles, generator tag, RSD, WLW manifest, and shortlink headers"
+msgstr ""
+
+#: includes/settings.php:245
+msgid "Non-Singular Block CSS Trimming"
+msgstr ""
+
+#: includes/settings.php:249
+msgid "Dequeue unused core block stylesheets on non-singular listing views"
+msgstr ""
