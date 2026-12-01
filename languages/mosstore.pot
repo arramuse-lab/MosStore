@@ -1,0 +1,852 @@
+# Copyright (C) 2026 Arramuse Lab
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MosStore 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/arramuse-lab/MosStore/issues\n"
+"POT-Creation-Date: 2026-12-01 09:06+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: mosstore\n"
+
+#: 404.php:18
+msgid "Page Not Found"
+msgstr ""
+
+#: 404.php:20
+msgid "The piece or editorial entry you requested could not be found. Search the catalog below or return to our latest seasonal arrivals."
+msgstr ""
+
+#: 404.php:27
+msgid "Return Home"
+msgstr ""
+
+#: 404.php:31
+msgid "Browse All Products"
+msgstr ""
+
+#: archive.php:49 index.php:72 search.php:66
+msgid "Previous"
+msgstr ""
+
+#: archive.php:50 index.php:73 search.php:67
+msgid "Next"
+msgstr ""
+
+#: archive.php:56
+msgid "No Entries Found"
+msgstr ""
+
+#: archive.php:57
+msgid "There are currently no published items in this archive."
+msgstr ""
+
+#: comments.php:14
+msgid "Comments"
+msgstr ""
+
+#. translators: 1: comment count, 2: post title
+#: comments.php:22
+msgid "%1$s Comment on \"%2$s\""
+msgid_plural "%1$s Comments on \"%2$s\""
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:50
+msgid "Older Comments"
+msgstr ""
+
+#: comments.php:51
+msgid "Newer Comments"
+msgstr ""
+
+#: comments.php:57
+msgid "Comments are closed."
+msgstr ""
+
+#. translators: %s: site name
+#: footer.php:30
+msgid "About %s"
+msgstr ""
+
+#: footer.php:41
+msgid "Explore"
+msgstr ""
+
+#: footer.php:54 inc/breadcrumbs.php:24 inc/setup.php:435
+msgid "Home"
+msgstr ""
+
+#: footer.php:56 woocommerce.php:70
+msgid "All Products"
+msgstr ""
+
+#: footer.php:74
+msgid "Client Care"
+msgstr ""
+
+#: footer.php:77
+msgid "Account & Orders"
+msgstr ""
+
+#: footer.php:80
+msgid "Privacy Policy"
+msgstr ""
+
+#: footer.php:82
+msgid "Search Catalog"
+msgstr ""
+
+#: footer.php:87
+msgid "Follow Us"
+msgstr ""
+
+#: footer.php:91
+msgid "Assign a Social Links Menu under Appearance -> Menus to display your boutique channels here."
+msgstr ""
+
+#. translators: 1: current year, 2: site name
+#: footer.php:102
+msgid "© %1$s %2$s. All rights reserved."
+msgstr ""
+
+#: footer.php:110 inc/setup.php:104
+msgid "Footer Navigation"
+msgstr ""
+
+#: footer.php:132 inc/settings.php:125
+msgid "Contact Concierge"
+msgstr ""
+
+#: header.php:25
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:34
+msgid "Open navigation menu"
+msgstr ""
+
+#: header.php:61 inc/setup.php:102
+msgid "Primary Navigation"
+msgstr ""
+
+#: header.php:80
+msgid "Toggle search"
+msgstr ""
+
+#: header.php:90
+msgid "My Account"
+msgstr ""
+
+#: header.php:97
+msgid "Shopping Bag"
+msgstr ""
+
+#: header.php:114
+msgid "Mobile Navigation"
+msgstr ""
+
+#: header.php:121
+msgid "Close navigation menu"
+msgstr ""
+
+#: index.php:37
+msgid "Latest Editorial"
+msgstr ""
+
+#: index.php:44
+msgid "JOURNAL"
+msgstr ""
+
+#: index.php:79
+msgid "Nothing Published Yet"
+msgstr ""
+
+#: index.php:80
+msgid "New editorial stories and seasonal drops will appear here soon."
+msgstr ""
+
+#: page.php:56 templates/template-storefront.php:35
+msgid "Page navigation"
+msgstr ""
+
+#: page.php:56 single.php:85
+msgid "Pages:"
+msgstr ""
+
+#. translators: %s: search query
+#: search.php:28
+msgid "Search Results for \"%s\""
+msgstr ""
+
+#: search.php:33
+msgid "Search Catalog & Journal"
+msgstr ""
+
+#: search.php:73
+msgid "No Matching Results"
+msgstr ""
+
+#: search.php:74
+msgid "Try refining your search keywords or browse our latest seasonal collections."
+msgstr ""
+
+#: searchform.php:13
+msgid "Search pieces, collections, or stories..."
+msgstr ""
+
+#: searchform.php:14
+msgid "Search articles and pages..."
+msgstr ""
+
+#: searchform.php:22
+msgid "Search products, collections, and editorial posts on this site."
+msgstr ""
+
+#: searchform.php:25
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:36
+msgid "Submit search"
+msgstr ""
+
+#: sidebar.php:10 inc/setup.php:116
+msgid "Editorial Sidebar"
+msgstr ""
+
+#: sidebar.php:15
+msgid "Search"
+msgstr ""
+
+#: sidebar.php:30
+msgid "Recent Stories"
+msgstr ""
+
+#: sidebar.php:53 woocommerce.php:63
+msgid "Categories"
+msgstr ""
+
+#: single.php:85
+msgid "Post pages"
+msgstr ""
+
+#: single.php:99
+msgid "Tagged:"
+msgstr ""
+
+#: single.php:108
+msgid "About the author"
+msgstr ""
+
+#: single.php:144
+msgid "Previous Story"
+msgstr ""
+
+#: single.php:145
+msgid "Next Story"
+msgstr ""
+
+#: woocommerce.php:32
+msgid "Filters"
+msgstr ""
+
+#: woocommerce.php:37
+msgid "Catalog Filters"
+msgstr ""
+
+#: woocommerce.php:90
+msgid "Sort By"
+msgstr ""
+
+#: woocommerce.php:92
+msgid "Newest Arrivals"
+msgstr ""
+
+#: woocommerce.php:93
+msgid "Best Sellers"
+msgstr ""
+
+#: woocommerce.php:94
+msgid "Price: Low to High"
+msgstr ""
+
+#: woocommerce.php:95
+msgid "Price: High to Low"
+msgstr ""
+
+#: inc/admin-notice.php:17 inc/admin-notice.php:37
+msgid "Yoast SEO"
+msgstr ""
+
+#: inc/admin-notice.php:18 inc/admin-notice.php:39
+msgid "Rank Math SEO"
+msgstr ""
+
+#: inc/admin-notice.php:19 inc/admin-notice.php:41
+msgid "All in One SEO"
+msgstr ""
+
+#: inc/admin-notice.php:20 inc/admin-notice.php:43
+msgid "SEOPress"
+msgstr ""
+
+#: inc/admin-notice.php:21 inc/admin-notice.php:45
+msgid "The SEO Framework"
+msgstr ""
+
+#: inc/admin-notice.php:127
+msgid "Welcome to MosStore."
+msgstr ""
+
+#: inc/admin-notice.php:128
+msgid "Customize your storefront presets under Theme Settings, and activate your preferred SEO plugin (or MosStore Companion) for Schema.org JSON-LD and WooCommerce return policy metadata."
+msgstr ""
+
+#: inc/admin-notice.php:132
+msgid "Open MosStore Settings"
+msgstr ""
+
+#: inc/admin-notice.php:142 inc/settings.php:691
+msgid "Activate MosStore Companion"
+msgstr ""
+
+#: inc/admin-notice.php:146
+msgid "Browse SEO Plugins on WordPress.org"
+msgstr ""
+
+#: inc/admin-notice.php:150
+msgid "Dismiss"
+msgstr ""
+
+#: inc/block-styles-patterns.php:22
+msgid "MosStore Editorial Panel"
+msgstr ""
+
+#: inc/block-styles-patterns.php:30
+msgid "MosStore Glass Panel"
+msgstr ""
+
+#: inc/block-styles-patterns.php:38
+msgid "MosStore Editorial Quote"
+msgstr ""
+
+#: inc/block-styles-patterns.php:46
+msgid "MosStore Sharp Outline"
+msgstr ""
+
+#: inc/block-styles-patterns.php:60
+msgid "MosStore Boutique"
+msgstr ""
+
+#: inc/block-styles-patterns.php:72
+msgid "Editorial Atelier Statement"
+msgstr ""
+
+#: inc/block-styles-patterns.php:73
+msgid "Centered modest fashion brand statement with eyebrow, display headline, and shop action."
+msgstr ""
+
+#: inc/block-styles-patterns.php:77
+msgid "SEASONAL ATELIER"
+msgstr ""
+
+#: inc/block-styles-patterns.php:79
+msgid "Measured drape, quiet elegance, and effortless everyday movement."
+msgstr ""
+
+#: inc/block-styles-patterns.php:81
+msgid "Crafted in breathable natural blends with calm palettes tailored for modern modest dressing from morning errands to evening gatherings."
+msgstr ""
+
+#: inc/block-styles-patterns.php:84
+msgid "View Collection"
+msgstr ""
+
+#: inc/block-styles-patterns.php:94
+msgid "Fabric & Care Guide Columns"
+msgstr ""
+
+#: inc/block-styles-patterns.php:95
+msgid "Three-column garment craftsmanship and care overview for product or about pages."
+msgstr ""
+
+#: inc/block-styles-patterns.php:101
+msgid "Breathable Fabrics"
+msgstr ""
+
+#: inc/block-styles-patterns.php:103
+msgid "Lightweight matte crepe and fluid woven twill chosen for opaque coverage and all-day comfort."
+msgstr ""
+
+#: inc/block-styles-patterns.php:109
+msgid "Tailored Proportions"
+msgstr ""
+
+#: inc/block-styles-patterns.php:111
+msgid "Relaxed shoulders, clean cuffs, and generous lengths balanced for graceful silhouette flow."
+msgstr ""
+
+#: inc/block-styles-patterns.php:117
+msgid "Gentle Garment Care"
+msgstr ""
+
+#: inc/block-styles-patterns.php:119
+msgid "Cold gentle wash, shade line-dry, and low steam preserve texture and deep dye richness."
+msgstr ""
+
+#: inc/breadcrumbs.php:35 inc/breadcrumbs.php:43 inc/setup.php:440
+msgid "Shop"
+msgstr ""
+
+#: inc/breadcrumbs.php:99
+msgid "Journal"
+msgstr ""
+
+#. translators: %s: search query
+#: inc/breadcrumbs.php:196
+msgid "Search: %s"
+msgstr ""
+
+#: inc/settings.php:18
+msgid "Pure Atelier"
+msgstr ""
+
+#: inc/settings.php:19
+msgid "Crisp gallery white with warm stone ink, sharp buttons, and slate accents."
+msgstr ""
+
+#: inc/settings.php:34
+msgid "Warm Linen"
+msgstr ""
+
+#: inc/settings.php:35
+msgid "Soft ivory lookbook canvas with borderless surfaces and espresso typography."
+msgstr ""
+
+#: inc/settings.php:50
+msgid "Liquid Glass"
+msgstr ""
+
+#: inc/settings.php:51
+msgid "Frosted translucent glass surfaces with soft radial ambient lighting."
+msgstr ""
+
+#: inc/settings.php:66
+msgid "Noir Atelier"
+msgstr ""
+
+#: inc/settings.php:67
+msgid "Smoked midnight dark mode with luminous stone typography and subtle glass depth."
+msgstr ""
+
+#: inc/settings.php:108 inc/settings.php:576
+msgid "New Drop"
+msgstr ""
+
+#: inc/settings.php:109
+msgid "Quiet Tailoring"
+msgstr ""
+
+#: inc/settings.php:110
+msgid "Fluid silhouettes crafted in breathable drape fabrics for everyday grace and simplicity."
+msgstr ""
+
+#: inc/settings.php:111
+msgid "Explore Collection"
+msgstr ""
+
+#: inc/settings.php:114 inc/settings.php:594 template-parts/storefront-showcase.php:91
+msgid "NEW ARRIVAL"
+msgstr ""
+
+#: inc/settings.php:119
+msgid "Effortless layering shaped for motion, poise, and enduring wardrobe calm."
+msgstr ""
+
+#: inc/settings.php:120
+msgid "Shop Editorial"
+msgstr ""
+
+#: inc/settings.php:123 inc/settings.php:636 template-parts/storefront-showcase.php:193
+msgid "BEST SELLER"
+msgstr ""
+
+#: inc/settings.php:126
+msgid "Modern modest wardrobe essentials designed with measured drape, natural tones, and timeless simplicity."
+msgstr ""
+
+#: inc/settings.php:252 inc/settings.php:253
+msgid "MosStore Settings"
+msgstr ""
+
+#: inc/settings.php:295
+msgid "Select Banner Image"
+msgstr ""
+
+#: inc/settings.php:296
+msgid "Use This Image"
+msgstr ""
+
+#: inc/settings.php:297
+msgid "No image selected"
+msgstr ""
+
+#: inc/settings.php:411
+msgid "MosStore Theme Settings"
+msgstr ""
+
+#: inc/settings.php:412
+msgid "Customize your atelier aesthetic, CSS design presets, editorial storefront banners, and layout controls."
+msgstr ""
+
+#. translators: %s: theme version
+#: inc/settings.php:414
+msgid "v%s"
+msgstr ""
+
+#: inc/settings.php:423
+msgid "1-Click Design Presets"
+msgstr ""
+
+#: inc/settings.php:424
+msgid "Select a starting palette and surface style. You can refine any individual token below."
+msgstr ""
+
+#: inc/settings.php:444
+msgid "Layout & Surface Geometry"
+msgstr ""
+
+#: inc/settings.php:447
+msgid "Editorial Sidebar Position"
+msgstr ""
+
+#: inc/settings.php:450
+msgid "None (Full-Width Boutique)"
+msgstr ""
+
+#: inc/settings.php:451
+msgid "Right Sidebar"
+msgstr ""
+
+#: inc/settings.php:452
+msgid "Left Sidebar"
+msgstr ""
+
+#: inc/settings.php:454
+msgid "Controls sidebar placement on blog, archive, and search views. WooCommerce Shop uses the dedicated Shop Catalog Filters sidebar automatically."
+msgstr ""
+
+#: inc/settings.php:458
+msgid "Header Overlay Mode"
+msgstr ""
+
+#: inc/settings.php:462
+msgid "Overlay transparent header over the front page Hero Banner (transitions to solid on scroll)"
+msgstr ""
+
+#: inc/settings.php:467
+msgid "Surface Border Style"
+msgstr ""
+
+#: inc/settings.php:471
+msgid "Non-Border airy card surfaces (form inputs remain subtly framed for usability)"
+msgstr ""
+
+#: inc/settings.php:476
+msgid "Ambient Radial Lighting"
+msgstr ""
+
+#: inc/settings.php:480
+msgid "Enable soft radial ambient backdrop glow behind translucent surfaces"
+msgstr ""
+
+#: inc/settings.php:485
+msgid "Card Corner Radius"
+msgstr ""
+
+#: inc/settings.php:494
+msgid "Surface Opacity"
+msgstr ""
+
+#: inc/settings.php:503
+msgid "Backdrop Blur"
+msgstr ""
+
+#: inc/settings.php:515
+msgid "Color Palette Tokens"
+msgstr ""
+
+#: inc/settings.php:519
+msgid "Canvas Background"
+msgstr ""
+
+#: inc/settings.php:520
+msgid "Card & Header Surface"
+msgstr ""
+
+#: inc/settings.php:521
+msgid "Primary Accent / CTA"
+msgstr ""
+
+#: inc/settings.php:522
+msgid "Accent Hover State"
+msgstr ""
+
+#: inc/settings.php:523
+msgid "Heading Ink"
+msgstr ""
+
+#: inc/settings.php:524
+msgid "Body Text Ink"
+msgstr ""
+
+#: inc/settings.php:525
+msgid "Muted Metadata Ink"
+msgstr ""
+
+#: inc/settings.php:541
+msgid "Storefront Boutique Showcase"
+msgstr ""
+
+#: inc/settings.php:542
+msgid "Configure the editorial Hero Campaign Banner, New Arrival showcase, Lookbook Campaign band, and Best Seller strip."
+msgstr ""
+
+#: inc/settings.php:545
+msgid "Hero Campaign Banner"
+msgstr ""
+
+#: inc/settings.php:549
+msgid "Display full-bleed Hero Campaign Banner on the front page"
+msgstr ""
+
+#: inc/settings.php:554
+msgid "Hero Banner Image"
+msgstr ""
+
+#: inc/settings.php:562
+msgid "No image selected (uses editorial tonal canvas)"
+msgstr ""
+
+#: inc/settings.php:566 inc/settings.php:616
+msgid "Choose Image"
+msgstr ""
+
+#: inc/settings.php:567 inc/settings.php:617
+msgid "Remove"
+msgstr ""
+
+#: inc/settings.php:573
+msgid "Hero Eyebrow / Headline / CTA"
+msgstr ""
+
+#: inc/settings.php:577
+msgid "Season Headline"
+msgstr ""
+
+#: inc/settings.php:579
+msgid "Short campaign description"
+msgstr ""
+
+#: inc/settings.php:581 inc/settings.php:622
+msgid "CTA Label"
+msgstr ""
+
+#: inc/settings.php:582
+msgid "CTA URL or #anchor"
+msgstr ""
+
+#: inc/settings.php:587
+msgid "New Arrival Grid"
+msgstr ""
+
+#: inc/settings.php:591
+msgid "Show 4-column New Arrival showcase section"
+msgstr ""
+
+#: inc/settings.php:595
+msgid "View All URL (defaults to Shop)"
+msgstr ""
+
+#: inc/settings.php:600
+msgid "Editorial Campaign Lookbook"
+msgstr ""
+
+#: inc/settings.php:604
+msgid "Show full-bleed Editorial Campaign banner between New Arrival and Best Seller"
+msgstr ""
+
+#: inc/settings.php:612
+msgid "No image selected (uses editorial tonal banner)"
+msgstr ""
+
+#: inc/settings.php:621
+msgid "Watermark wordmark (defaults to Site Title)"
+msgstr ""
+
+#: inc/settings.php:623
+msgid "CTA URL"
+msgstr ""
+
+#: inc/settings.php:629
+msgid "Best Seller Carousel Strip"
+msgstr ""
+
+#: inc/settings.php:633
+msgid "Show Best Seller horizontal product slider"
+msgstr ""
+
+#: inc/settings.php:641
+msgid "Footer Brand Statement"
+msgstr ""
+
+#: inc/settings.php:647
+msgid "Floating Concierge Button (Optional)"
+msgstr ""
+
+#: inc/settings.php:650
+msgid "https://... (leave empty to hide)"
+msgstr ""
+
+#: inc/settings.php:651
+msgid "Accessible button label"
+msgstr ""
+
+#: inc/settings.php:660
+msgid "Technical SEO & Schema.org Integration"
+msgstr ""
+
+#: inc/settings.php:662
+msgid "MosStore Companion Active"
+msgstr ""
+
+#: inc/settings.php:664
+msgid "Technical SEO, Schema.org @graph JSON-LD, Open Graph, Twitter Cards, and WooCommerce MerchantReturnPolicy are active."
+msgstr ""
+
+#: inc/settings.php:665
+msgid "Open Companion Settings"
+msgstr ""
+
+#. translators: %s: active SEO plugin name
+#: inc/settings.php:673
+msgid "SEO Plugin Active: %s"
+msgstr ""
+
+#: inc/settings.php:679
+msgid "MosStore keeps all templates 100% presentational so your SEO plugin manages metadata, canonicals, and Schema.org structured data cleanly without conflicts."
+msgstr ""
+
+#: inc/settings.php:681
+msgid "No SEO Plugin Detected"
+msgstr ""
+
+#: inc/settings.php:682
+msgid "MosStore keeps SEO metadata strictly in plugin territory so your rankings stay portable when switching themes. Activate MosStore Companion or search for a supported SEO plugin on WordPress.org:"
+msgstr ""
+
+#: inc/settings.php:705
+msgid "Save Theme Settings"
+msgstr ""
+
+#: inc/setup.php:103
+msgid "Social Links Menu"
+msgstr ""
+
+#: inc/setup.php:118
+msgid "Displayed on blog, archive, and search views when a left or right sidebar is enabled."
+msgstr ""
+
+#: inc/setup.php:128
+msgid "Shop Catalog Filters"
+msgstr ""
+
+#: inc/setup.php:130
+msgid "Left filter sidebar displayed on WooCommerce shop and product taxonomy archives."
+msgstr ""
+
+#: inc/setup.php:140
+msgid "Footer Column 1"
+msgstr ""
+
+#: inc/setup.php:142
+msgid "Optional widgets for the first footer column."
+msgstr ""
+
+#: inc/setup.php:152
+msgid "Footer Column 2"
+msgstr ""
+
+#: inc/setup.php:154
+msgid "Optional widgets for the second footer column."
+msgstr ""
+
+#: inc/setup.php:270
+msgid "(Untitled)"
+msgstr ""
+
+#: inc/woocommerce.php:68 inc/woocommerce.php:83 template-parts/storefront-showcase.php:124 template-parts/storefront-showcase.php:235
+msgid "Sold Out"
+msgstr ""
+
+#: inc/woocommerce.php:106
+msgid "Delivery & Care"
+msgstr ""
+
+#: inc/woocommerce.php:110
+msgid "Weight"
+msgstr ""
+
+#: inc/woocommerce.php:115
+msgid "Dispatch"
+msgstr ""
+
+#: inc/woocommerce.php:116
+msgid "Shipped within 24 hours after payment confirmation"
+msgstr ""
+
+#: inc/woocommerce.php:119
+msgid "Sizing Note"
+msgstr ""
+
+#: inc/woocommerce.php:120
+msgid "Allow 1-2.5 cm artisanal tailoring tolerance"
+msgstr ""
+
+#: template-parts/breadcrumbs.php:16
+msgid "Breadcrumb"
+msgstr ""
+
+#: template-parts/more-stories.php:27
+msgid "More From The Journal"
+msgstr ""
+
+#: template-parts/post-card.php:29 template-parts/post-card.php:37
+msgid "Featured"
+msgstr ""
+
+#: template-parts/storefront-showcase.php:29
+msgid "Featured Campaign"
+msgstr ""
+
+#: template-parts/storefront-showcase.php:138
+msgid "View All"
+msgstr ""
+
+#: template-parts/storefront-showcase.php:147
+msgid "Editorial Lookbook"
+msgstr ""
+
+#: template-parts/storefront-showcase.php:201
+msgid "Scroll best sellers left"
+msgstr ""
+
+#: template-parts/storefront-showcase.php:206
+msgid "Best selling products"
+msgstr ""
+
+#: template-parts/storefront-showcase.php:251
+msgid "Scroll best sellers right"
+msgstr ""

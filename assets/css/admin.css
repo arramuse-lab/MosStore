@@ -1,0 +1,197 @@
+/* ==========================================================================
+   MosStore WP Dashboard Settings Styles
+   Scoped strictly to Appearance -> MosStore Settings
+   ========================================================================== */
+
+.ms-admin-wrap {
+	max-width: 1120px;
+	margin-top: 20px;
+}
+
+.ms-admin-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 20px;
+}
+
+.ms-admin-lead {
+	margin: 6px 0 0;
+	color: #50575e;
+	font-size: 14px;
+}
+
+.ms-admin-version {
+	display: inline-block;
+	padding: 4px 10px;
+	border: 1px solid #dcdcde;
+	background: #ffffff;
+	font-size: 12px;
+	font-weight: 600;
+	color: #2c3338;
+	border-radius: 4px;
+}
+
+.ms-admin-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 22px 24px;
+	margin-bottom: 20px;
+}
+
+.ms-admin-card h2 {
+	margin-top: 0;
+	margin-bottom: 8px;
+	font-size: 16px;
+}
+
+.ms-admin-columns {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+	gap: 20px;
+}
+
+.ms-preset-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 14px;
+	margin-top: 14px;
+}
+
+.ms-preset-tile {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding: 16px;
+	border: 2px solid #dcdcde;
+	border-radius: 8px;
+	background: #f9fafb;
+	cursor: pointer;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.ms-preset-tile:hover {
+	border-color: #64748b;
+	background: #ffffff;
+}
+
+.ms-preset-tile.is-selected {
+	border-color: #1c1917;
+	background: #ffffff;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.ms-preset-tile:focus-within {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.ms-preset-swatches {
+	display: flex;
+	gap: 6px;
+}
+
+.ms-preset-swatches span {
+	width: 22px;
+	height: 22px;
+	border-radius: 999px;
+	border: 1px solid rgba(0, 0, 0, 0.14);
+}
+
+.ms-preset-name {
+	font-weight: 600;
+	font-size: 14px;
+	color: #1d2327;
+}
+
+.ms-preset-desc {
+	font-size: 12px;
+	line-height: 1.45;
+	color: #50575e;
+}
+
+.ms-range-row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.ms-range-row input[type="range"] {
+	width: 190px;
+}
+
+.ms-range-row output {
+	min-width: 46px;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+
+.ms-inline-fields {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.ms-mt-8 {
+	margin-top: 10px;
+}
+
+.ms-media-control {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.ms-media-preview {
+	max-width: 280px;
+	min-height: 76px;
+	border: 1px dashed #c3c4c7;
+	border-radius: 6px;
+	padding: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #f6f7f7;
+}
+
+.ms-media-preview img {
+	max-height: 120px;
+	width: auto;
+	display: block;
+	border-radius: 4px;
+}
+
+.ms-media-empty {
+	font-size: 12px;
+	color: #646970;
+	text-align: center;
+}
+
+.ms-media-actions {
+	display: flex;
+	gap: 8px;
+}
+
+.ms-status-pill {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	background: #f0f0f1;
+	color: #3c434a;
+}
+
+.ms-status-pill.is-active {
+	background: #edfaef;
+	color: #005c12;
+}
+
+.ms-admin-actions-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
