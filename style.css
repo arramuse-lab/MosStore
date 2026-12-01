@@ -3,7 +3,7 @@ Theme Name: MosStore
 Theme URI: https://github.com/arramuse-lab/MosStore
 Author: Arramuse Lab
 Author URI: https://github.com/arramuse-lab
-Description: Minimalist editorial e-commerce and modest fashion boutique WordPress theme built for WooCommerce and modern publishing. Features a transparent-to-solid sticky header, full-bleed campaign banners, 4-column lookbook grids, horizontal best-seller strips, filterable catalog sidebars, four 1-click design presets (Pure Atelier, Warm Linen, Liquid Glass, Noir Atelier), zero-jQuery accessible keyboard navigation, locally bundled variable WOFF2 typography, and 0.000 CLS Core Web Vitals engineering.
+Description: MosStore is a minimalist editorial e-commerce and modest fashion boutique WordPress theme engineered for WooCommerce and modern publishing. Built with a transparent-to-solid sticky overlay header, 4-band Storefront Boutique template (Hero Campaign Banner, 4-column New Arrival lookbook grid, full-bleed Editorial Lookbook watermark band, and horizontal Best Seller carousel with Sold Out badges), filterable WooCommerce catalog sidebar, editorial single product gallery with Delivery & Care card, four 1-click CSS custom property presets (Pure Atelier, Warm Linen, Liquid Glass, Noir Atelier) under Appearance -> MosStore Settings, self-hosted SIL OFL 1.1 variable WOFF2 fonts (Raleway + Inter), priority LCP preloading, zero-jQuery accessible keyboard navigation, and 100% WordPress.org theme-territory separation.
 Requires at least: 6.4
 Tested up to: 6.8
 Requires PHP: 7.4
@@ -11,7 +11,7 @@ Version: 1.0.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: mosstore
-Tags: e-commerce, blog, grid-layout, one-column, two-columns, left-sidebar, right-sidebar, block-patterns, block-styles, custom-background, custom-colors, custom-header, custom-logo, custom-menu, editor-style, featured-images, footer-widgets, full-width-template, sticky-post, theme-options, threaded-comments, translation-ready
+Tags: e-commerce, blog, grid-layout, one-column, two-columns, left-sidebar, right-sidebar, block-patterns, block-styles, custom-background, custom-colors, custom-header, custom-logo, custom-menu, editor-style, featured-images, flexible-header, footer-widgets, full-width-template, sticky-post, theme-options, threaded-comments, translation-ready, wide-blocks
 
 MosStore WordPress Theme, Copyright 2026 Arramuse Lab
 MosStore is distributed under the terms of the GNU GPLv2 or later.
